@@ -8,7 +8,7 @@
 
 | Component | Module | Status | Key Artifact |
 |-----------|--------|--------|-------------|
-| **The Bet** | M1 | [ ] | `01-the-bet/` |
+| **The Bet** | M1 | [x] | `01-the-bet/` |
 | **The Moat** | M2 | [ ] | `02-the-moat/` |
 | **The Margin** | M3 | [ ] | `03-the-margin/` |
 | **The Contract** | M4 | [ ] | `04-the-contract/` |
@@ -21,13 +21,13 @@
 
 **What we're building, for whom, why now.**
 
-- **Product:**
-- **AI Value Archetype:**
-- **Vulnerability Scores:** Moat __/5 · Data __/5 · Platform __/5
-- **Top Risk:**
-- **Confidence:** H / M / L
-- **Prototype:** [link]
-- **Kill Criteria:**
+- **Product:** doggio, a pre-launch Czech marketplace for verified force-free training and kindergarten.
+- **AI Value Archetype:** Copilot.
+- **Vulnerability Scores:** Pre-launch judgments — contextual moat 2/5, data advantage 1/5, platform exposure 3/5.
+- **Risk to test:** Can owners find a suitable trainer with a bookable slot after reading the report?
+- **Confidence:** Low for commercial impact. The workflow is documented.
+- **Prototype:** [Offline consult walkthrough](01-the-bet/consult-demo.html) · [Public marketplace demo with sample data](https://demo.doggio.cz/demo/start?persona=owner&returnHost=doggio.cz) · [Doggio+ behaviour micro-consult design and pilot test](01-the-bet/prototype.md).
+- **Kill Criteria:** The documented rollout requires a corpus-coverage check. Stop if the pilot rules out enough extra completed bookings to cover AI report costs.
 
 → Details: [`01-the-bet/`](01-the-bet/)
 
