@@ -9,7 +9,7 @@
 | Component | Module | Status | Key Artifact |
 |-----------|--------|--------|-------------|
 | **The Bet** | M1 | [x] | `01-the-bet/` |
-| **The Moat** | M2 | [ ] | `02-the-moat/` |
+| **The Moat** | M2 | [x] | `02-the-moat/` |
 | **The Margin** | M3 | [ ] | `03-the-margin/` |
 | **The Contract** | M4 | [ ] | `04-the-contract/` |
 | **The Guardrails** | M5 | [ ] | `05-the-guardrails/` |
@@ -37,11 +37,11 @@
 
 **Why this won't get copied in 6 months.**
 
-- **Data Flywheel Score:** __/20
-- **Weakest Loop:**
-- **Competitive Position:** [describe axes + placement]
-- **Encroachment Defense:**
-- **Vendor Portability:** Ready / Partial / Locked
+- **Data Flywheel Score:** 6/20, a pre-launch design assessment.
+- **Weakest Loop:** Correction and network tie at 1/5. Test trainer corrections first.
+- **Competitive Position:** Narrow focus on force-free care with a designed handoff from behaviour report to local trainer booking.
+- **Encroachment Defense:** Use trainer-reviewed mismatches to improve referrals and measure suitable local availability.
+- **Vendor Portability:** Partial. OpenRouter is the documented generation gateway. A tested replacement remains unverified.
 
 → Details: [`02-the-moat/`](02-the-moat/)
 
